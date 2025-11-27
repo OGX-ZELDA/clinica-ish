@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blue Smile Clinic — Dental Care</title>
+  <meta name="description" content="Modern dental clinic with an experienced team and digital technology. Book your appointment online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <div class="logo">🦷</div>
+        <div class="brand-text">
+          <span class="brand-name">Blue Smile Clinic</span>
+          <span class="brand-sub">dental care</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#sobre">About</a>
+        <a href="#contacto">Contact</a>
+        <a href="#formulario" class="btn btn-small">Book appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Your new <span class="grad">smile</span> starts here</h1>
+        <p>Modern treatments, an experienced team, and care that puts your comfort first.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#formulario">Book now</a>
+          <a class="btn btn-ghost" href="#sobre">Learn more</a>
+        </div>
+      </div>
+      <img 
+        class="hero-img" 
+        src="https://davincismiles.com.au/wp-content/uploads/2023/06/Bottom-scaled.jpg" 
+        alt="Dentist attending a smiling patient">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="sobre" class="section">
+    <div class="container grid-two">
+      <div>
+        <h2>About the clinic</h2>
+        <p>At <strong>Blue Smile Clinic</strong>, we combine technology, comfort, and human care. We work with digital equipment and state-of-the-art materials to ensure safe and long-lasting results.</p>
+        <ul class="bullets">
+          <li>Paediatric dentistry & prevention</li>
+          <li>Whitening & aesthetics</li>
+          <li>Implants & prosthetics</li>
+          <li>Orthodontics (invisible aligners)</li>
+        </ul>
+      </div>
+      <img 
+        class="about-img" 
+        src="https://thumbs.dreamstime.com/b/equipe-de-dentistas-novos-67147886.jpg" 
+        alt="Team of dentists at the clinic">
+    </div>
+  </section>
+
+  <!-- Treatments -->
+  <section class="section muted">
+    <div class="container">
+      <header class="section-head">
+        <div>
+          <h2>Treatments</h2>
+          <p class="muted">The most requested services at our clinic.</p>
+        </div>
+      </header>
+
+      <div class="services">
+
+        <article class="service">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.mVBoyr--HLrCnBDgcak3aQHaFj?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" 
+               alt="Dental aesthetic treatment">
+          <h3>Dental Aesthetics</h3>
+          <p>Veneers, composite bonding and professional whitening for a brighter smile.</p>
+        </article>
+
+        <article class="service">
+          <img src="https://tse1.explicit.bing.net/th/id/OIP.L_2yS18xHgNXtvWOmTPPPwHaE8?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" 
+               alt="Dental implant">
+          <h3>Implantology</h3>
+          <p>Single implants and fixed prosthetics with 3D technology.</p>
+        </article>
+
+        <article class="service">
+          <img src="https://th.bing.com/th/id/R.d7b4164a437d0aaf55ebf9bc29ba39b2?rik=n5ROoiN8Unxbug&pid=ImgRaw&r=0" 
+               alt="Clear orthodontic aligner">
+          <h3>Orthodontics</h3>
+          <p>Clear aligners and aesthetic braces tailored to your smile.</p>
+        </article>
+
+        <article class="service">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.IhypTflDPa4q1nw5lPSFowHaE7?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" 
+               alt="Child in paediatric dental appointment">
+          <h3>Paediatric Dentistry</h3>
+          <p>Specialised, gentle care for children.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contacto" class="section">
+    <div class="container grid">
+      <div class="card">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><strong>Phone:</strong> <a href="tel:+351210000000">+351 21 000 0000</a></li>
+          <li><strong>Email:</strong> <a href="mailto:consultas@sorrisoazul.pt">consultas@sorrisoazul.pt</a></li>
+          <li><strong>Address:</strong> Av. Example, 123 — Lisbon</li>
+          <li><strong>Opening hours:</strong> Mon–Fri 9:00–19:00, Sat 9:00–13:00</li>
+        </ul>
+        <img class="map-img" 
+             src="https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?auto=format&fit=crop&w=800&q=80" 
+             alt="Clinic map illustration">
+      </div>
+
+      <!-- Booking Form -->
+      <aside id="formulario" class="card">
+        <h2>Appointment form</h2>
+        <form class="form" action="mailto:consultas@sorrisoazul.pt" method="post" enctype="text/plain">
+
+          <div class="field">
+            <label for="nome">Full name</label>
+            <input id="nome" name="nome" type="text" placeholder="Your name" required>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="your@email.pt" required>
+            </div>
+            <div class="field">
+              <label for="telefone">Phone</label>
+              <input id="telefone" name="telefone" type="tel" placeholder="+351 ..." required>
+            </div>
+          </div>
+
+          <div class="field-grid three">
+            <div class="field">
+              <label for="data">Preferred date</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+            <div class="field">
+              <label for="hora">Time</label>
+              <input id="hora" name="hora" type="time" required>
+            </div>
+            <div class="field">
+              <label for="motivo">Reason</label>
+              <select id="motivo" name="motivo" required>
+                <option value="" disabled selected>Select</option>
+                <option>Routine check-up</option>
+                <option>Pain/Emergency</option>
+                <option>Whitening</option>
+                <option>Implants</option>
+                <option>Orthodontics</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Message (optional)</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Tell us briefly about your case."></textarea>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" required>
+            <span>I have read and accept the privacy policy.</span>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Send request</button>
+
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Blue Smile Clinic. All rights reserved.</p>
+      <a class="tiny" href="#formulario">Book appointment</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
